@@ -1,3 +1,8 @@
+* Standard Compliance
+There is a [[https://github.com/davazp/jscl/milestones/ANSI%20Compliance][ANSI Compliance milestone]]
+to track the issues related to missing features from the standard.
+
+
 * Contributing
 If you are interested in contributing to JSCL, you could consider to
 join some of us to the *#jscl* channel in the freenode IRC server.
