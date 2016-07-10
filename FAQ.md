@@ -10,8 +10,8 @@ One has to call `compile-toplevel` with the quoted form one wishes to *disassemb
 
 which would output
 
-```js
-"var l1=internals.intern('NIL','COMMON-LISP');
+```
+var l1=internals.intern('NIL','COMMON-LISP');
 (function(){var TMP=(function(){var SYMBOL=l1,VALUE=SYMBOL.value;
 if (VALUE===undefined) throw 'Variable `'+SYMBOL.name+\"' is unbound.\";
 return VALUE;
@@ -26,5 +26,4 @@ return VALUE;
  else if (typeof TMP=='object'&&'car' in TMP) return TMP.car;
  else throw 'CAR called on non-list argument';
 })();
-"
 ```
