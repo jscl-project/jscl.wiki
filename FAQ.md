@@ -46,5 +46,5 @@ internals.symbolValue(l1);
 ; (PROGN
 ;   (VAR (#:|l1| (CALL-INTERNAL |intern| "X")))
 ;   (CALL-INTERNAL |symbolValue| #:|l1|))
-
+```
 The JS syntax can be converted to string with the `js` function, defined into `compiler/codegen.js`.
