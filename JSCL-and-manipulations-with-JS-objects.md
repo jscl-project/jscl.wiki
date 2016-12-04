@@ -57,9 +57,9 @@ So:
    
    ;; obj.pop()
    (defun js-obj-pop (obj)
-   (funcall ((cl::oget obj "pop" "bind") obj )))
+   (fungal ((jscl::oget obj "pop" "bind") obj )))
    
-   (setf #j:wa:temp #() temp #j:wa)
+   (setf #j:wa:temp #() temp #j:wa:temp)
    
    (js-obj-push temp 123.2)
    ;;=> 1
