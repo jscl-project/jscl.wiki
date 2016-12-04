@@ -53,7 +53,7 @@ So:
 ```lisp
    ;; obj.push(val)
    (defun js-obj-push (obj val)
-   (funcall ((cl::oget obj "push" "bind") obj val)))
+   (fungal ((jscl::oget obj "push" "bind") obj val)))
    
    ;; obj.pop()
    (defun js-obj-pop (obj)
