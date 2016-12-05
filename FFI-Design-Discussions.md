@@ -1,4 +1,4 @@
-I open this issue to discuss the design of the FFI system.
+I open this page to discuss the design of the FFI system.
 
 ## Current situation
 
