@@ -10,7 +10,7 @@ On top of that, a `#j` macrocharacter is implemented so `(#j:console:log "test")
 
 ## Problem 1: accessing properties of your own CL variables
 
-#j: always work with the *root* object, which make it inconvenient to work with your own CL variables. You can't do
+`#j:` always work with the *root* object, which make it inconvenient to work with your own CL variables. You can't do
 
 ```javascript
 (defvar canvas (#j:document:querySelector "#canvas"))
