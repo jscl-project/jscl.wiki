@@ -22,9 +22,9 @@ On top of that, a `#j` macrocharacter is implemented so `(#j:console:log "test")
 - Make `#j:a:b:c` expand to `(oget a "b" "c")`. Then you can use `*root*` if you need to or it could be provided by the shortcut `#j::a:b` (oget *root* "a" "b").   I don't like the first argument being different but not the syntax.  Perhaps its hould be `(#j/a:b:c)` instead??
 
 
-## Constructing new objects
+## Problem 2: Constructing new objects
 
 
-## Conversion between Lisp and JS values
+## Problem 3: Conversion between Lisp and JS values
 
 `oget` converts between JS and Lisp values automatically. Sometimes we do not want this, how should we disable this?  Another variant of `#j::` or `#j/`?  A special variable `*convert-ffi-values*`?  My concern with the latter is that special variables could not play well with async code.
