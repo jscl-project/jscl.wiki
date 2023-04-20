@@ -6,15 +6,6 @@ This is a page for those non-wizard JSCL users to find some clues to do somethin
 
 Please feel free to edit this page, add more examples or more questions.
 
-# Table of Contents
-
-* [How to alert](how-to-alert)
-* [How to access JS object in JSCL](how-to-access-js-object-in-jscl)
-* [How to access JSCL function in JS](how-to-access-jscl-function-in-js)
-* [How to add JSCL function to DOM event listener as callback](how-to-add-jscl-function-to-dom-event-listener-as-callback)
-* [How to compile my Lisp file](how-to-compile-my-lisp-file)
-* [How to compile my Lisp file and expose functions/macros to the REPL](how-to-compile-my-lisp-file-and-expose-functionsmacros-to-the-repl)
-
 ## How to alert?
 
 ```lisp
@@ -39,7 +30,7 @@ https://github.com/jscl-project/jscl/wiki/FFI-Design-Discussions
 
 <img width="1079" alt="imagen" src="https://user-images.githubusercontent.com/1756956/233224966-26c2cd26-b75d-4536-a841-b715883e9abf.png">
 
-## how to access JSCL function in JS?
+## How to access JSCL function in JS?
 
 This might not be the best way, but this is the only method I know.
 
