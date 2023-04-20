@@ -51,7 +51,7 @@ Syntax:
 
 `(jscl::oset value obj key)`
 
-Also, jscl::oget is setf-able:
+Also, `jscl::oget` is setf-able:
 
 `(setf (jscl::oget obj key) value)`
 
@@ -84,6 +84,18 @@ Use lambda:
 ```lisp
 (#j:setTimeout (lambda () (#j:alert "Timeout")) 2000)
 ```
+
+## How to expose a Lisp function to Javascript world?
+
+Set the value of `#j:myJSFunction` to the Lisp function.
+
+Example: 
+
+`(setf #j:myJSFunction (lambda (x y z) (format nil "~a, ~a and ~a" x y z)))`
+
+Then we can access the function from Javascript. At the console evaluate:
+
+`myJSFunction(1,2,3)` => "1, 2 and 3"
 
 ## How to compile my Lisp file?
 
