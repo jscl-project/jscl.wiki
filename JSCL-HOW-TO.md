@@ -41,7 +41,16 @@ This might not be the best way, but this is the only method I know.
 
 ![imagen](https://user-images.githubusercontent.com/1756956/233225405-5c28f14d-2267-4837-9608-84158582585d.png)
 
-## How to call methods of JS objects?
+## How to access JS object properties? (without reader syntax)
+
+Use `jscl::oget` to read, `jscl::oset` to set.
+
+Syntax:
+
+`(jscl::oget obj key)`
+`(jscl::oset value obj key)`
+
+## How to call methods of JS objects? (without reader syntax)
 
 Use `jscl::oget` to get the method and then call it:
 
