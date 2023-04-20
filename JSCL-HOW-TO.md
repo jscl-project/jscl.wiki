@@ -48,6 +48,7 @@ Use `jscl::oget` to read, `jscl::oset` to set.
 Syntax:
 
 `(jscl::oget obj key)`
+
 `(jscl::oset value obj key)`
 
 Also, jscl::oget is setf-able:
@@ -67,6 +68,10 @@ Example, call `send` method of `websocket` object, passing `message` as argument
 ```lisp
 ((jscl::oget websocket "send") message)
 ```
+
+## How to convert between JS and Lisp representations?
+
+Use `jscl::js-to-lisp` and `jscl::lisp-to-js`.
 
 ## How to add JSCL function to DOM event listener as callback?
 
