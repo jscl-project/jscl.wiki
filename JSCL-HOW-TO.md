@@ -50,6 +50,11 @@ Syntax:
 `(jscl::oget obj key)`
 `(jscl::oset value obj key)`
 
+Also, jscl::oget is setf-able:
+
+`(setf (jscl::oget obj key) value)`
+
+
 ## How to call methods of JS objects? (without reader syntax)
 
 Use `jscl::oget` to get the method and then call it:
