@@ -47,8 +47,56 @@ I don't know, please edit this.
 
 ## How to compile my Lisp file?
 
-TODO
+```sh
+sbcl --load jscl.lisp \
+     --eval '(jscl:bootstrap)' \
+     --eval '(jscl:compile-application (list "~/source/file1.lisp" "~/source/file2.lisp" "~/source/file3.lisp") "~/source/app.js")' \
+     --eval '(quit)'
+```
+
+add the generated `app.js` to your HTML:
+
+```diff
+    <script>
+      var jqconsole = $("#console").jqconsole("", "");
+    </script>
+     <script src="jscl.js" type="text/javascript"></script>
++    <script src="app.js" type="text/javascript"></script>
+    <script src="jscl-web.js" type="text/javascript"></script>
+```
 
 ## How to compile my Lisp file and expose functions/macros to the REPL?
 
-TODO
+This is tricky, but feasible, and problematic.
+
+```sh
+sbcl --load jscl.lisp \
+     --eval '(jscl:bootstrap)' \
+     --load bundle.lisp \
+     --eval '(jscl:compile-application (list "~/source/file1.lisp" "~/source/file2.lisp" "~/source/file3.lisp") "~/source/app.js")' \
+     --eval '(quit)'
+```
+
+Where is the `bundle.lisp`? 
+
+https://github.com/jscl-project/jscl/issues/443#issuecomment-1233404538
+
+**REPLACE** `jscl.js` with the generated `app.js` to your HTML:
+
+```diff
+    <script>
+      var jqconsole = $("#console").jqconsole("", "");
+    </script>
+-     <script src="jscl.js" type="text/javascript"></script>
++     <script src="app.js" type="text/javascript"></script>
+    <script src="jscl-web.js" type="text/javascript"></script>
+```
+
+Discussion about this feature:
+
+https://github.com/jscl-project/jscl/discussions/468#discussioncomment-5653148
+
+Caused problem:
+
+https://github.com/jscl-project/jscl/discussions/469#discussioncomment-5666608
+
