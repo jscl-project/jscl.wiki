@@ -41,6 +41,19 @@ This might not be the best way, but this is the only method I know.
 
 ![imagen](https://user-images.githubusercontent.com/1756956/233225405-5c28f14d-2267-4837-9608-84158582585d.png)
 
+## How to call methods of JS objects?
+
+Use `jscl::oget` to get the method and then call it:
+
+```lisp
+((jscl::oget obj method-name) &rest args)
+```
+Example, call `send` method of `websocket` object, passing `message` as argument:
+
+```lisp
+((jscl::oget websocket "send") message)
+```
+
 ## How to add JSCL function to DOM event listener as callback?
 
 **HELP NEEDED**
