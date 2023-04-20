@@ -43,7 +43,7 @@ This might not be the best way, but this is the only method I know.
 
 ## How to add JSCL function to DOM event listener as callback?
 
-I don't know, please edit this.
+**HELP NEEDED**
 
 ## How to compile my Lisp file?
 
