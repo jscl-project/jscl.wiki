@@ -78,6 +78,10 @@ Use `jscl::js-to-lisp` and `jscl::lisp-to-js`.
 Use lambda:
 
 ```lisp
+(#j:document:body:addEventListener "mousedown" (lambda (ev) (#j:console:log "Mouse down")))
+```
+
+```lisp
 (#j:setTimeout (lambda () (#j:alert "Timeout")) 2000)
 ```
 
