@@ -75,7 +75,11 @@ Use `jscl::js-to-lisp` and `jscl::lisp-to-js`.
 
 ## How to add JSCL function to DOM event listener as callback?
 
-**HELP NEEDED**
+Use lambda:
+
+```lisp
+(#j:setTimeout (lambda () (#j:alert "Timeout")) 2000)
+```
 
 ## How to compile my Lisp file?
 
