@@ -72,6 +72,13 @@ Use lambda:
 (#j:setTimeout (lambda () (#j:alert "Timeout")) 2000)
 ```
 
+Or function:
+
+```lisp
+(defun on-mousedown (event) (format t "mouse is down: ~A~%" event))
+(#j:document:body:addEventListener "mousedown" #'on-mousedown)
+```
+
 ## How to expose a Lisp function to Javascript world?
 
 Set the value of `#j:myJSFunction` to the Lisp function.
