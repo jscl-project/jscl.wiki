@@ -12,8 +12,6 @@ Please feel free to edit this page, add more examples or more questions.
 (#j:alert "this is an alert")
 ```
 
-<img width="662" alt="imagen" src="https://user-images.githubusercontent.com/1756956/233224267-445e426c-c447-4ed0-b0b5-8e5be3f61904.png">
-
 ## How to access JS object in JSCL?
 
 With `#j:` and replace dot `.` with `:`, you can access almost everything.
@@ -25,21 +23,10 @@ https://github.com/jscl-project/jscl/wiki/JSCL-and-manipulations-with-JS-objects
 https://github.com/jscl-project/jscl/wiki/FFI-Design-Discussions
 
 ```lisp
-#j:navigator:appVersion
+CL-USER> #j:navigator:appVersion
+"5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36"
+CL-USER> 
 ```
-
-<img width="1079" alt="imagen" src="https://user-images.githubusercontent.com/1756956/233224966-26c2cd26-b75d-4536-a841-b715883e9abf.png">
-
-## How to access JSCL function in JS?
-
-This might not be the best way, but this is the only method I know.
-
-```lisp
-(defun hello () (#j:console:log "Hello, World!"))
-(setf #j:hello #'hello)
-```
-
-![imagen](https://user-images.githubusercontent.com/1756956/233225405-5c28f14d-2267-4837-9608-84158582585d.png)
 
 ## How to access JS object properties? (without reader syntax)
 
