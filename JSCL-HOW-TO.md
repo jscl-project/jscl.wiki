@@ -115,7 +115,7 @@ This is tricky, but feasible, and problematic.
 sbcl --load jscl.lisp \
      --eval '(jscl:bootstrap)' \
      --load bundle.lisp \
-     --eval '(jscl:compile-application (list "~/source/file1.lisp" "~/source/file2.lisp" "~/source/file3.lisp") "~/source/app.js")' \
+     --eval '(jscl:bundle-application (list "~/source/file1.lisp" "~/source/file2.lisp" "~/source/file3.lisp") "~/source/app.js")' \
      --eval '(quit)'
 ```
 get [bundle.lisp](https://github.com/jscl-project/jscl/issues/443#issuecomment-1233404538)
