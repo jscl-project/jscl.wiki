@@ -16,17 +16,13 @@ Please feel free to edit this page, add more examples or more questions.
 
 With `#j:` and replace dot `.` with `:`, you can access almost everything.
 
-To find out more:
-
-https://github.com/jscl-project/jscl/wiki/JSCL-and-manipulations-with-JS-objects
-
-https://github.com/jscl-project/jscl/wiki/FFI-Design-Discussions
-
 ```lisp
 CL-USER> #j:navigator:appVersion
 "5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36"
 CL-USER> 
 ```
+
+Read more: [JSCL and manipulations with JS objects](https://github.com/jscl-project/jscl/wiki/JSCL-and-manipulations-with-JS-objects), [FFI Design Discussions](https://github.com/jscl-project/jscl/wiki/FFI-Design-Discussions)
 
 ## How to access JS object properties? (without reader syntax)
 
@@ -122,10 +118,7 @@ sbcl --load jscl.lisp \
      --eval '(jscl:compile-application (list "~/source/file1.lisp" "~/source/file2.lisp" "~/source/file3.lisp") "~/source/app.js")' \
      --eval '(quit)'
 ```
-
-Where is the `bundle.lisp`? 
-
-https://github.com/jscl-project/jscl/issues/443#issuecomment-1233404538
+get [bundle.lisp](https://github.com/jscl-project/jscl/issues/443#issuecomment-1233404538)
 
 **REPLACE** `jscl.js` with the generated `app.js` to your HTML:
 
@@ -137,12 +130,5 @@ https://github.com/jscl-project/jscl/issues/443#issuecomment-1233404538
 +     <script src="app.js" type="text/javascript"></script>
     <script src="jscl-web.js" type="text/javascript"></script>
 ```
-
-Discussion about this feature:
-
-https://github.com/jscl-project/jscl/discussions/468#discussioncomment-5653148
-
-Caused problem:
-
-https://github.com/jscl-project/jscl/discussions/469#discussioncomment-5666608
+Read more: [REPL exposure]( https://github.com/jscl-project/jscl/discussions/468#discussioncomment-5653148), [downside of bundle-application](https://github.com/jscl-project/jscl/discussions/469#discussioncomment-5666608)
 
