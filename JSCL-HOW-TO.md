@@ -77,7 +77,21 @@ Or function:
 
 ## How to access a Lisp variable from JavaScript world?
 
-I don't know yet. Please help.
+in JSCL REPL:
+
+```lisp
+CL-USER> (defparameter *counter* 0)
+*COUNTER*
+CL-USER> 
+```
+
+then in JavaScript Console:
+
+```javascript
+>> jscl.packages["CL-USER"].symbols["*COUNTER*"].value
+```
+
+This seems to be working, but I don't know if this is appropriate.
 
 ## How to expose a Lisp function to JavaScript world?
 
