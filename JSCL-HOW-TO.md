@@ -75,7 +75,11 @@ Or function:
 (#j:document:body:addEventListener "mousedown" #'on-mousedown)
 ```
 
-## How to expose a Lisp function to Javascript world?
+## How to access a Lisp variable from JavaScript world?
+
+I don't know yet. Please help.
+
+## How to expose a Lisp function to JavaScript world?
 
 Set the value of `#j:myJSFunction` to the Lisp function.
 
