@@ -1,5 +1,5 @@
 * Standard Compliance
-There is a [[https://github.com/davazp/jscl/milestones/ANSI%20Compliance][ANSI Compliance milestone]]
+There is a [[https://github.com/jscl-project/jscl/milestone/1][ANSI Compliance milestone]]
 to track the issues related to missing features from the standard.
 
 
